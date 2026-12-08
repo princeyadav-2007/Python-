@@ -1,0 +1,6 @@
+print("Full name split Method")
+fn = input("Enter full name: ")
+lo = fn.strip()
+ti = lo.title()
+sp = ti.split()
+print(sp)
